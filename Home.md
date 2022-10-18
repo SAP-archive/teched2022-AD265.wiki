@@ -16,7 +16,7 @@ The requirements to follow the exercises in this repository are...
 
 - [Getting Started](0.-Getting-Started)
 - [Exercise 1 - Import an API from SAP S/4HANA Cloud](1.-Importing-APIs)
-- [Exercise 2 - Testing the API](2.-Local-%26-Hybrid-Tests)
+- [Exercise 2 - Testing the API](2.-Local-Tests)
 - [Exercise 3 - Delegating Requests](3.-Delegating-Requests)
 - [Exercise 4 - Replicating Data](4.-Replicating-Data)
 - [Exercise 5 - Prebuilt Integration Packages](5.-Prebuilt-Integration-Packages)
