@@ -5,8 +5,7 @@ _AD265 - Bringing Service Integration to Your Fingertips_.
 
 ## Overview
 
-This session introduces attendees to do service integration and event-based data federation with SAP Cloud Application Programming Model by using principles of domain-driven design and hexagonal architecture. Learn how SAP Cloud SDK covers connectivity, destinations, and resilience behind the scenes. Use prebuilt integration packages for common SAP software services, such as business partners in SAP S/4HANA or workforce personas in SAP SuccessFactors solutions, thus boosting delivery with SAP Cloud Application Programming Model.
-Learn how SAP Cloud SDK covers connectivity, destinations, and resilience behind the scenes.
+This session introduces attendees to do service integration and event-based data federation with [SAP Cloud Application Programming Model](https://cap.cloud.sap) by using principles of domain-driven design and hexagonal architecture.  Use prebuilt integration packages for common SAP software services, such as business partners in SAP S/4HANA, thus boosting delivery with SAP Cloud Application Programming Model.  Learn how SAP Cloud SDK covers connectivity, destinations, and resilience behind the scenes.
 
 ## Requirements
 
@@ -24,9 +23,15 @@ To follow the exercises in this repository, you need to have
 - [Exercise 5 - Prebuilt Integration Packages](5.-Prebuilt-Integration-Packages)
 - [Summary](6.-Summary)
 
-## Obtaining Support
 
-Support for the content in this repository is available during the actual time of the online session for which this content has been designed. Otherwise, you may request support via the [Issues](https://github.com/SAP-samples/teched2022-AD265/issues) tab.
+## Spotlights
 
-## License
-Copyright (c) 2022 SAP SE or an SAP affiliate company. All rights reserved. This project is licensed under the Apache Software License, version 2.0 except as noted otherwise in the [LICENSE](LICENSES/Apache-2.0.txt) file.
+When doing the exercises, we'll also benefit from these key design principles and value propositions of CAP:
+
+- **Accelerated Development** at **Minimized Costs** through CAP's principles of
+- **Grow-as-you-go** and **Convention over Configuration**.
+- **Focus on Domain**, e.g. when capturing domain models.
+- **Proven Best Practices**, served out of the box.
+- **Services and Events**, used for integration and replica updates
+
+[Visit the _About CAP_ page in the capire docs for details.](https://cap.cloud.sap/docs/about)
